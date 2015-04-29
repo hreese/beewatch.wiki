@@ -7,3 +7,5 @@
 * [Beehive in a jar](http://removeandreplace.com/2013/05/07/how-to-easily-make-a-beehive-in-a-jar-backyard-project-diy/)
 
 # Documentation
+
+* [Landesanstalt für Bienenkunde Uni Hohenheim](https://bienenkunde.uni-hohenheim.de/)
