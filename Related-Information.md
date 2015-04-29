@@ -9,3 +9,4 @@
 # Documentation
 
 * [Landesanstalt für Bienenkunde Uni Hohenheim](https://bienenkunde.uni-hohenheim.de/)
+* [Mihai Iulian Florea - Automatic detection of honeybees in a hive](http://uu.diva-portal.org/smash/get/diva2:645634/FULLTEXT01.pdf)
