@@ -8,7 +8,8 @@
 
 # Documentation
 
-* [Landesanstalt für Bienenkunde Uni Hohenheim](https://bienenkunde.uni-hohenheim.de/)
-* [Mihai Iulian Florea - Automatic detection of honeybees in a hive](http://uu.diva-portal.org/smash/get/diva2:645634/FULLTEXT01.pdf)
+* [Bee Hacker](http://www.beehacker.com/)
 * [Urban Bee Lab – Bee Monitoring Technology](http://urbanbeelab.okno.be/doku.php?id=bee_monitoring_technology)
 * [Bee Monitoring @ OpenGreens](http://opengreens.net/category/opengreens/city-honeybees)
+* [Landesanstalt für Bienenkunde Uni Hohenheim](https://bienenkunde.uni-hohenheim.de/)
+* [Mihai Iulian Florea - Automatic detection of honeybees in a hive](http://uu.diva-portal.org/smash/get/diva2:645634/FULLTEXT01.pdf)
