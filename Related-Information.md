@@ -4,5 +4,6 @@
 * [Instructables: Build a scale to weigh bee hives](http://www.instructables.com/id/Build-a-scale-to-weigh-bee-hives/)
 * [Instructables: Beehive Wrap Up Cocoon with Environmental Monitoring](http://www.instructables.com/id/Beehive-Wrap-Up-Cocoon-with-Environmental-Monitori/)
 * [Instructables: How to Document your Busy Bees](http://www.instructables.com/id/How-to-Document-your-Busy-Bees/)
+* [Beehive in a jar](http://removeandreplace.com/2013/05/07/how-to-easily-make-a-beehive-in-a-jar-backyard-project-diy/)
 
 # Documentation
