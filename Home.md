@@ -4,12 +4,16 @@ TODO…
 
 # Hardware
 
+## Wishlist
+
+
+
 ## I²C-Addresses
 
 Address | Device
 ------- | -------
 0100XXX | MCP23017 (Shift Register)
-1001XXX | LM75B (temp. sensor)
+1001XXX | [LM75B](http://www.digikey.de/product-detail/en/LM75BD,112/568-10323-5-ND/2034292) (temp. sensor)
 # Software
 
 TODO…
