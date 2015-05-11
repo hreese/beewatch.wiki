@@ -2,6 +2,7 @@ Part | Digikey | eBay | another place
 ---- | ------- | ---- | -------------
 Fairchild Semiconductor QRE1113GR (reflective IR sensor) | [QRE1113GRCT-ND](http://www.digikey.com/product-detail/en/QRE1113GR/QRE1113GRCT-ND/965713) | - | -
 16-bit I²C IO-Expander | [MCP23017-E/SO-ND](http://www.digikey.de/product-detail/en/MCP23017-E%2FSO/MCP23017-E%2FSO-ND/894271) | - | -
+cheap STM32F103C8T6 develboard ([use as I²C to USB bridge](https://github.com/daniel-thompson/i2c-star)) | - | [chinamüll](http://www.ebay.de/itm/141518628837) | -
 
 ## potentially unneccessary
 
