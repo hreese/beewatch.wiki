@@ -4,9 +4,7 @@ TODO…
 
 # Hardware
 
-## Wishlist
-
-
+[Bill of Materials/Where to get the stuff](BOM_Sourcing)
 
 ## I²C-Addresses
 
