@@ -14,3 +14,7 @@
 * [Landesanstalt für Bienenkunde Uni Hohenheim](https://bienenkunde.uni-hohenheim.de/)
 * [Mihai Iulian Florea - Automatic detection of honeybees in a hive](http://uu.diva-portal.org/smash/get/diva2:645634/FULLTEXT01.pdf)
 * [Beekeeping Basics (Pennstate University)](http://www.lehighvalleybeekeepers.org/Documents/BeekeepingBasics.pdf)
+
+# misc
+
+* [FreeBSD on Carambola 2](http://adrianchadd.blogspot.de/2015/05/freebsd-wifi-build-or-wait-you-can-run.html)
