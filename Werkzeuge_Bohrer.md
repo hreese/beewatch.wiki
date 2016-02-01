@@ -1,1 +1,1 @@
-* [Forstner-Bohrer}(http://www.feinewerkzeuge.de/fisch-forstnerbohrer.html) 99€
+* [Forstner-Bohrer](http://www.feinewerkzeuge.de/fisch-forstnerbohrer.html) 99€
