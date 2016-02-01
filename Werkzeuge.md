@@ -1,3 +1,3 @@
-[Sägen](Werkzeuge_Saegen)
-[Bohrer](Werkzeuge_Bohrer)
-[Arbeitsschutz](Werkzeuge_Schutz)
+* [Sägen](Werkzeuge_Saegen)
+* [Bohrer](Werkzeuge_Bohrer)
+* [Arbeitsschutz](Werkzeuge_Schutz)
