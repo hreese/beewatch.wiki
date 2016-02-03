@@ -1,0 +1,1 @@
+* [Stabiler Stahl-Anschlagwinkel, groß](http://www.feinewerkzeuge.de/winkel.html), 10,95€
