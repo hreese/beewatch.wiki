@@ -2,3 +2,4 @@
 * [Bohrer](Werkzeuge_Bohrer)
 * [Arbeitsschutz](Werkzeuge_Schutz)
 * [Schärfen](Werkzeuge_Schaerfen)
+* [misc](Werkzeuge_Misc)
