@@ -14,7 +14,7 @@
 * 1x USBProg
 
 # Wireless Data Transmission
-* 9x [nRF24L01+](https://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P)
+* 10x [nRF24L01+](https://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P)
 * 2x 2,4G GHz WLAN Antenna
 * 1x [150Mbit USB Stick WiFi b/g/n with Antenna](https://www.ebay.de/itm/WLAN-150Mbit-USB-Stick-WIFI-Antenne-Adapter-Raspberry-Pi-3-2-Zero-/253048385251)
 * 1x [EDUP EP-N8508 Nano USB 2.0 150Mbps Wifi Network Adapter - Black](http://www.volumerate.com/product/844048166)
@@ -24,6 +24,7 @@
 * 1x [DS18B20 Temperatur-Sensor (wasserdicht), ca. 1 Meter Kabel](https://www.ebay.de/itm/DS18B20-Wasserdicht-Digital-Temperatur-Fuehler-Sensor-1-wire-Raspberry-Pi-Arduino-/252715001868)
 * 1x [DHT21/AM2301 Capacitive Digital Temperature & Humidity Sensor - Black](http://www.volumerate.com/product/844151396)
 * 1x [BME680-Breakout (Luftfeuchtigkeits-, Druck-, Temperatur- & Luftgütesensor)](http://www.watterott.com/de/BME680-Breakout)
+* 1x [HC-SR501 Motion Sensor](http://henrysbench.capnfatz.com/henrys-bench/arduino-sensors-and-input/arduino-hc-sr501-motion-sensor-tutorial/)
 
 # Misc
 * 5x [8-Channel Logic Level Converter Module Bi-Directional 5V-3V](https://www.ebay.de/itm/1-5PCS-2-4-8CH-I2C-IIC-Logic-Level-Converter-Module-Bi-Directional-5V-3V-/272625561854)
