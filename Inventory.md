@@ -30,6 +30,7 @@
 * 10x [4-Channel Logic Level Converter Module Bi-Directional 5V-3V](https://www.ebay.de/itm/1-5PCS-2-4-8CH-I2C-IIC-Logic-Level-Converter-Module-Bi-Directional-5V-3V-/272625561854)
 * 1x [NFC RFID PN532 Lese/Schreib Modul passend für Raspberry und Arduino ](https://www.ebay.de/itm/NFC-RFID-PN532-Lese-Schreib-Modul-passend-f%C3%BCr-Raspberry-und-Arduino/332522733657)
 * 2x [DS3231 RTC Board Real Time Clock Module for Arduino Raspberry Pi](http://www.volumerate.com/product/844277258)
+* 1x [RTC DS1307 AT24C32 IIC Real Time Clock Modul](https://www.ebay.de/itm/RTC-DS1307-AT24C32-IIC-Real-Time-Clock-Modul-Temperatur-Arduino-Raspberry-Pi-/252713824213)
 * 1x [8-Channel 5V Relay Module](https://www.sainsmart.com/products/8-channel-5v-relay-module)
 * 1x [HC-SR04 Ultrasonic Sensor Distance Measuring Module - Blue](http://www.volumerate.com/product/844133696)
 * 2x [DC 4.1~26V to 0.8~20V MP1584 DC-DC Adjustable Buck Converter Module](http://www.volumerate.com/product/844440170)
