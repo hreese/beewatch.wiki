@@ -25,6 +25,7 @@
 * 1x [DHT21/AM2301 Capacitive Digital Temperature & Humidity Sensor - Black](http://www.volumerate.com/product/844151396)
 * 1x [BME680-Breakout (Luftfeuchtigkeits-, Druck-, Temperatur- & Luftgütesensor)](http://www.watterott.com/de/BME680-Breakout)
 * 1x [HC-SR501 Motion Sensor](http://henrysbench.capnfatz.com/henrys-bench/arduino-sensors-and-input/arduino-hc-sr501-motion-sensor-tutorial/)
+* 25x [Reflective Photo Sensor](https://www.digikey.de/product-detail/en/on-semiconductor/QRE1113GR/QRE1113GRCT-ND/965713)
 
 # Misc
 * 5x [8-Channel Logic Level Converter Module Bi-Directional 5V-3V](https://www.ebay.de/itm/1-5PCS-2-4-8CH-I2C-IIC-Logic-Level-Converter-Module-Bi-Directional-5V-3V-/272625561854)
