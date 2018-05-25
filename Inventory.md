@@ -11,7 +11,7 @@
 * 1x Arduino Duemilanove (ATMEGA328)
 * 1x Arduino Pro Mini ATMega328 Clone
 
-# Devel Boards
+# Devel & Programming
 * 1x [STM32f0Discovery](http://www.st.com/en/evaluation-tools/stm32f0discovery.html)
 * 1x USBProg
 
@@ -29,6 +29,7 @@
 * 1x [HC-SR501 Motion Sensor](http://henrysbench.capnfatz.com/henrys-bench/arduino-sensors-and-input/arduino-hc-sr501-motion-sensor-tutorial/)
 * 2x [Messfühler für TEAM CUISINE Bluetooth-Grillthermometer und Bratenthermometer](https://www.amazon.de/gp/product/B072N5CJ45/)
 * 25x [Reflective Photo Sensor](https://www.digikey.de/product-detail/en/on-semiconductor/QRE1113GR/QRE1113GRCT-ND/965713)
+* 1x [HC-SR04 Ultrasonic Sensor Distance Measuring Module - Blue](http://www.volumerate.com/product/844133696)
 
 # Misc
 * 5x [8-Channel Logic Level Converter Module Bi-Directional 5V-3V](https://www.ebay.de/itm/1-5PCS-2-4-8CH-I2C-IIC-Logic-Level-Converter-Module-Bi-Directional-5V-3V-/272625561854)
@@ -37,7 +38,6 @@
 * 2x [DS3231 RTC Board Real Time Clock Module for Arduino Raspberry Pi](http://www.volumerate.com/product/844277258)
 * 1x [RTC DS1307 AT24C32 IIC Real Time Clock Modul](https://www.ebay.de/itm/RTC-DS1307-AT24C32-IIC-Real-Time-Clock-Modul-Temperatur-Arduino-Raspberry-Pi-/252713824213)
 * 1x [8-Channel 5V Relay Module](https://www.sainsmart.com/products/8-channel-5v-relay-module)
-* 1x [HC-SR04 Ultrasonic Sensor Distance Measuring Module - Blue](http://www.volumerate.com/product/844133696)
 * 2x [DC 4.1~26V to 0.8~20V MP1584 DC-DC Adjustable Buck Converter Module](http://www.volumerate.com/product/844440170)
 * 1x [PCA9685 16 Kanal Driver Servomotor Treiber Modul PWM I2C ](https://www.ebay.de/itm/PCA9685-16-Kanal-Driver-Servomotor-Treiber-Modul-PWM-I2C-Arduino-Raspberry-Pi-/253285067342)
 * 5x STM32-Clones with [i2c-star](https://github.com/daniel-thompson/i2c-star)
