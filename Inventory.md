@@ -1,4 +1,5 @@
-* 1x RAspberry Pi 1 von xeno
+* 1x [NanoPi NEO](http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO)
+* 1x Raspberry Pi 1 von xeno
 * ?x RAspberry Pi 1
 * 1x Raspberry Pi Zero V1.3
 * 1x Raspberry Pi Zero W
