@@ -27,6 +27,7 @@
 * 1x [DHT21/AM2301 Capacitive Digital Temperature & Humidity Sensor - Black](http://www.volumerate.com/product/844151396)
 * 1x [BME680-Breakout (Luftfeuchtigkeits-, Druck-, Temperatur- & Luftgütesensor)](http://www.watterott.com/de/BME680-Breakout)
 * 1x [HC-SR501 Motion Sensor](http://henrysbench.capnfatz.com/henrys-bench/arduino-sensors-and-input/arduino-hc-sr501-motion-sensor-tutorial/)
+* 2x [Messfühler für TEAM CUISINE Bluetooth-Grillthermometer und Bratenthermometer](https://www.amazon.de/gp/product/B072N5CJ45/)
 * 25x [Reflective Photo Sensor](https://www.digikey.de/product-detail/en/on-semiconductor/QRE1113GR/QRE1113GRCT-ND/965713)
 
 # Misc
