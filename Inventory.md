@@ -1,4 +1,5 @@
 * 1x RAspberry Pi 1 von xeno
+* ?x RAspberry Pi 1
 * 1x Raspberry Pi Zero V1.3
 * 1x Raspberry Pi Zero W
 * 1x Arduino Duemilanove (ATMEGA328)
@@ -8,3 +9,5 @@
 * 10x [4-Channel Logic Level Converter Module Bi-Directional 5V-3V](https://www.ebay.de/itm/1-5PCS-2-4-8CH-I2C-IIC-Logic-Level-Converter-Module-Bi-Directional-5V-3V-/272625561854)
 * 2x [Microphone Sensor](https://www.ebay.de/itm/2Stks-Microphone-Sensor-PIC-AVR-Sensitivity-Sound-Detection-Module-For-Arduino-/272433896278)
 * 2x 2,4G GHz WLAN Antenna
+* 1x [NFC RFID PN532 Lese/Schreib Modul passend für Raspberry und Arduino ](https://www.ebay.de/itm/NFC-RFID-PN532-Lese-Schreib-Modul-passend-f%C3%BCr-Raspberry-und-Arduino/332522733657)
+* 1x [DS3231 RTC Board Real Time Clock Module for Arduino Raspberry Pi](http://www.volumerate.com/product/844277258)
