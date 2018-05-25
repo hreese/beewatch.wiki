@@ -1,6 +1,7 @@
 # SBC
 * 1x [NanoPi NEO](http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO)
 * 1x [Carambola 2 Development Board](https://www.8devices.com/products/carambola-2) ([wiki](http://www.8devices.com/wiki/carambola:2:gettingstarted))
+* 2x [A20-OLinuXino-LIME2](https://www.olimex.com/wiki/A20-OLinuXino-LIME2)
 * 1x Raspberry Pi 1 von xeno
 * 2x Raspberry Pi 1
 * 1x Raspberry Pi Zero V1.3
