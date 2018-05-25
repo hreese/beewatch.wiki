@@ -17,6 +17,7 @@
 * 9x [nRF24L01+](https://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P)
 * 2x 2,4G GHz WLAN Antenna
 * 1x [150Mbit USB Stick WiFi b/g/n with Antenna](https://www.ebay.de/itm/WLAN-150Mbit-USB-Stick-WIFI-Antenne-Adapter-Raspberry-Pi-3-2-Zero-/253048385251)
+* 1x [EDUP EP-N8508 Nano USB 2.0 150Mbps Wifi Network Adapter - Black](http://www.volumerate.com/product/844048166)
 
 # Sensors
 * 2x [Microphone Sensor](https://www.ebay.de/itm/2Stks-Microphone-Sensor-PIC-AVR-Sensitivity-Sound-Detection-Module-For-Arduino-/272433896278)
