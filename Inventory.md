@@ -1,13 +1,16 @@
 * 1x [NanoPi NEO](http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO)
 * 1x [Carambola 2 Development Board](https://www.8devices.com/products/carambola-2) ([wiki](http://www.8devices.com/wiki/carambola:2:gettingstarted))
 * 1x Raspberry Pi 1 von xeno
-* ?x RAspberry Pi 1
+* 2x Raspberry Pi 1
 * 1x Raspberry Pi Zero V1.3
 * 1x Raspberry Pi Zero W
 * 1x Arduino Duemilanove (ATMEGA328)
-* 1x [STM32f0Discovery](http://www.st.com/en/evaluation-tools/stm32f0discovery.html)
+* 1x Arduino Pro Mini ATMega328 Clone
 
-* 8x [nRF24L01+](https://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P)
+* 1x [STM32f0Discovery](http://www.st.com/en/evaluation-tools/stm32f0discovery.html)
+* 1x USBProg
+
+* 9x [nRF24L01+](https://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P)
 
 * 5x [8-Channel Logic Level Converter Module Bi-Directional 5V-3V](https://www.ebay.de/itm/1-5PCS-2-4-8CH-I2C-IIC-Logic-Level-Converter-Module-Bi-Directional-5V-3V-/272625561854)
 * 10x [4-Channel Logic Level Converter Module Bi-Directional 5V-3V](https://www.ebay.de/itm/1-5PCS-2-4-8CH-I2C-IIC-Logic-Level-Converter-Module-Bi-Directional-5V-3V-/272625561854)
@@ -15,3 +18,5 @@
 * 2x 2,4G GHz WLAN Antenna
 * 1x [NFC RFID PN532 Lese/Schreib Modul passend für Raspberry und Arduino ](https://www.ebay.de/itm/NFC-RFID-PN532-Lese-Schreib-Modul-passend-f%C3%BCr-Raspberry-und-Arduino/332522733657)
 * 1x [DS3231 RTC Board Real Time Clock Module for Arduino Raspberry Pi](http://www.volumerate.com/product/844277258)
+* 1x [8-Channel 5V Relay Module](https://www.sainsmart.com/products/8-channel-5v-relay-module)
+* 1x [DHT21/AM2301 Capacitive Digital Temperature & Humidity Sensor - Black](http://www.volumerate.com/product/844151396)
