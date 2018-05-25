@@ -5,6 +5,7 @@
 * 2x Raspberry Pi 1
 * 1x Raspberry Pi Zero V1.3
 * 1x Raspberry Pi Zero W
+* 3x NodeMCU V3
 * 1x Arduino Duemilanove (ATMEGA328)
 * 1x Arduino Pro Mini ATMega328 Clone
 
