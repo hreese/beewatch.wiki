@@ -23,6 +23,7 @@
 * 2x [Microphone Sensor](https://www.ebay.de/itm/2Stks-Microphone-Sensor-PIC-AVR-Sensitivity-Sound-Detection-Module-For-Arduino-/272433896278)
 * 1x [DS18B20 Temperatur-Sensor (wasserdicht), ca. 1 Meter Kabel](https://www.ebay.de/itm/DS18B20-Wasserdicht-Digital-Temperatur-Fuehler-Sensor-1-wire-Raspberry-Pi-Arduino-/252715001868)
 * 1x [DHT21/AM2301 Capacitive Digital Temperature & Humidity Sensor - Black](http://www.volumerate.com/product/844151396)
+* 1x [BME680-Breakout (Luftfeuchtigkeits-, Druck-, Temperatur- & Luftgütesensor)](http://www.watterott.com/de/BME680-Breakout)
 
 # Misc
 * 5x [8-Channel Logic Level Converter Module Bi-Directional 5V-3V](https://www.ebay.de/itm/1-5PCS-2-4-8CH-I2C-IIC-Logic-Level-Converter-Module-Bi-Directional-5V-3V-/272625561854)
@@ -32,3 +33,5 @@
 * 1x [8-Channel 5V Relay Module](https://www.sainsmart.com/products/8-channel-5v-relay-module)
 * 1x [HC-SR04 Ultrasonic Sensor Distance Measuring Module - Blue](http://www.volumerate.com/product/844133696)
 * 2x [DC 4.1~26V to 0.8~20V MP1584 DC-DC Adjustable Buck Converter Module](http://www.volumerate.com/product/844440170)
+* 1x [PCA9685 16 Kanal Driver Servomotor Treiber Modul PWM I2C ](https://www.ebay.de/itm/PCA9685-16-Kanal-Driver-Servomotor-Treiber-Modul-PWM-I2C-Arduino-Raspberry-Pi-/253285067342)
+* 5x STM32-Clones with [i2c-star](https://github.com/daniel-thompson/i2c-star)
