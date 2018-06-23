@@ -3,11 +3,11 @@
 * 1x [Carambola 2 Development Board](https://www.8devices.com/products/carambola-2) ([wiki](http://www.8devices.com/wiki/carambola:2:gettingstarted))
 * 2x [A20-OLinuXino-LIME2](https://www.olimex.com/wiki/A20-OLinuXino-LIME2)
 * 1x Raspberry Pi 1 von xeno
-* 2x Raspberry Pi 1
+* 1x Raspberry Pi 1
 * 1x Raspberry Pi Zero V1.3
 * 1x Raspberry Pi Zero W
 * 3x NodeMCU V3
-* 2x Wemos D1 Mini Pro w/ Antenna
+* 1x Wemos D1 Mini Pro w/ Antenna
 * 1x Arduino Duemilanove (ATMEGA328)
 * 1x Arduino Pro Mini ATMega328 Clone
 
@@ -23,13 +23,13 @@
 
 # Sensors
 * 2x [Microphone Sensor](https://www.ebay.de/itm/2Stks-Microphone-Sensor-PIC-AVR-Sensitivity-Sound-Detection-Module-For-Arduino-/272433896278)
-* 1x [DS18B20 Temperatur-Sensor (wasserdicht), ca. 1 Meter Kabel](https://www.ebay.de/itm/DS18B20-Wasserdicht-Digital-Temperatur-Fuehler-Sensor-1-wire-Raspberry-Pi-Arduino-/252715001868)
+* ~1x [DS18B20 Temperatur-Sensor (wasserdicht), ca. 1 Meter Kabel](https://www.ebay.de/itm/DS18B20-Wasserdicht-Digital-Temperatur-Fuehler-Sensor-1-wire-Raspberry-Pi-Arduino-/252715001868)~
 * 1x [DHT21/AM2301 Capacitive Digital Temperature & Humidity Sensor - Black](http://www.volumerate.com/product/844151396)
 * 1x [BME680-Breakout (Luftfeuchtigkeits-, Druck-, Temperatur- & Luftgütesensor)](http://www.watterott.com/de/BME680-Breakout)
 * 1x [HC-SR501 Motion Sensor](http://henrysbench.capnfatz.com/henrys-bench/arduino-sensors-and-input/arduino-hc-sr501-motion-sensor-tutorial/)
 * 2x [Messfühler für TEAM CUISINE Bluetooth-Grillthermometer und Bratenthermometer](https://www.amazon.de/gp/product/B072N5CJ45/)
 * 25x [Reflective Photo Sensor](https://www.digikey.de/product-detail/en/on-semiconductor/QRE1113GR/QRE1113GRCT-ND/965713)
-* 1x [HC-SR04 Ultrasonic Sensor Distance Measuring Module - Blue](http://www.volumerate.com/product/844133696)
+* ~1x [HC-SR04 Ultrasonic Sensor Distance Measuring Module - Blue](http://www.volumerate.com/product/844133696)~
 
 # Misc
 * 5x [8-Channel Logic Level Converter Module Bi-Directional 5V-3V](https://www.ebay.de/itm/1-5PCS-2-4-8CH-I2C-IIC-Logic-Level-Converter-Module-Bi-Directional-5V-3V-/272625561854)
