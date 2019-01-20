@@ -38,7 +38,7 @@
 * 2x [DS3231 RTC Board Real Time Clock Module for Arduino Raspberry Pi](http://www.volumerate.com/product/844277258)
 * 1x [RTC DS1307 AT24C32 IIC Real Time Clock Modul](https://www.ebay.de/itm/RTC-DS1307-AT24C32-IIC-Real-Time-Clock-Modul-Temperatur-Arduino-Raspberry-Pi-/252713824213)
 * 1x [8-Channel 5V Relay Module](https://www.sainsmart.com/products/8-channel-5v-relay-module)
-* 2x [DC 4.1~26V to 0.8~20V MP1584 DC-DC Adjustable Buck Converter Module](http://www.volumerate.com/product/844440170)
+* 2x [DC 4.1\~26V to 0.8\~20V MP1584 DC-DC Adjustable Buck Converter Module](http://www.volumerate.com/product/844440170) ([pinout diagram](dc-dc_buck_converter_adjustable_mini_step_down_module.jpg))
 * 1x [PCA9685 16 Kanal Driver Servomotor Treiber Modul PWM I2C ](https://www.ebay.de/itm/PCA9685-16-Kanal-Driver-Servomotor-Treiber-Modul-PWM-I2C-Arduino-Raspberry-Pi-/253285067342)
 * 5x STM32-Clones with [i2c-star](https://github.com/daniel-thompson/i2c-star)
 * 3x [0,66" OLED Display Shield for WeMos](wemos_066_oled_shield) ([source](https://www.ebay.de/itm/D1-Mini-0-66-OLED-Display-Shield-IoT-Lua-NodeMCU-ESP8266-Arduino-WeMos/162908422144))
