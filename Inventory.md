@@ -41,3 +41,4 @@
 * 2x [DC 4.1~26V to 0.8~20V MP1584 DC-DC Adjustable Buck Converter Module](http://www.volumerate.com/product/844440170)
 * 1x [PCA9685 16 Kanal Driver Servomotor Treiber Modul PWM I2C ](https://www.ebay.de/itm/PCA9685-16-Kanal-Driver-Servomotor-Treiber-Modul-PWM-I2C-Arduino-Raspberry-Pi-/253285067342)
 * 5x STM32-Clones with [i2c-star](https://github.com/daniel-thompson/i2c-star)
+* 3x [0,66" OLED Display Shield for WeMos](wemos_066_oled_shield) ([source](https://www.ebay.de/itm/D1-Mini-0-66-OLED-Display-Shield-IoT-Lua-NodeMCU-ESP8266-Arduino-WeMos/162908422144))
