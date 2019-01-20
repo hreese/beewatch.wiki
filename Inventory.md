@@ -10,6 +10,7 @@
 * 4x Wemos D1 Mini Pro w/ external antenna (pinout diagram: [1](wemos_d1_mini_pro_pinout.jpg), [2](d1-mini-esp8266-board.jpg))
 * 1x Arduino Duemilanove (ATMEGA328)
 * 1x Arduino Pro Mini ATMega328 Clone
+* 1x Digispark Mini
 
 # Devel & Programming
 * 1x [STM32f0Discovery](http://www.st.com/en/evaluation-tools/stm32f0discovery.html)
