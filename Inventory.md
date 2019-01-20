@@ -6,8 +6,8 @@
 * 1x Raspberry Pi 1
 * 1x Raspberry Pi Zero V1.3
 * 1x Raspberry Pi Zero W
-* 3x NodeMCU V3
-* 4x Wemos D1 Mini Pro w/ external antenna ([pinout diagram](wemos_d1_mini_pro_pinout.jpg))
+* 3x NodeMCU V3 (pinout diagram: [1](lolin_nodemcu_gpio_pinout.png))
+* 4x Wemos D1 Mini Pro w/ external antenna (pinout diagram: [1](wemos_d1_mini_pro_pinout.jpg), [2](d1-mini-esp8266-board.jpg))
 * 1x Arduino Duemilanove (ATMEGA328)
 * 1x Arduino Pro Mini ATMega328 Clone
 
