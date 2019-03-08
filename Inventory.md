@@ -11,6 +11,7 @@
 * 1x Arduino Duemilanove (ATMEGA328)
 * 1x Arduino Pro Mini ATMega328 Clone
 * 1x Digispark Mini
+* 10x [STM32F103C8T6 boards (blue pill?)](https://www.aliexpress.com/item/Free-Shipping-STM32F103C8T6-ARM-STM32-Minimum-System-Development-Board-Module-Forarduino/32525208361.html)
 
 # Devel & Programming
 * 1x [STM32f0Discovery](http://www.st.com/en/evaluation-tools/stm32f0discovery.html)
